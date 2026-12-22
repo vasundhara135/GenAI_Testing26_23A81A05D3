@@ -1,0 +1,23 @@
+[
+ {
+  "id": "TC_001",
+  "title": "verify login success",
+  "preconditions": "Chrome Browser",
+  "steps": "open-click-insert-check",
+  "expected": "Login Success"
+ },
+ {
+  "id": "TC_002",
+  "title": "Add product to cart",
+  "preconditions": "product page",
+  "steps": "1.open shoes product,2.click add to cart",
+  "expected": "product should be added to cart"
+ },
+ {
+  "id": "TC_003",
+  "title": "Add multiple product to the cart",
+  "preconditions": "product listing available",
+  "steps": "1.open multiple product, 2.click add to cart",
+  "expected": "Both products should appear on cart"
+ }
+]
