@@ -31,6 +31,7 @@ Priority (High / Medium / Low)
 Example : 
 |Test Case ID|Test Scenario|Preconditions|Test Steps|Test Data|Expected Result|Test Type|Priority|
 |TC_001|Update product name|Admin is logged in and a product is available.|1.Open the product page. 2. Select a product. 3. Change its name. 4. Click Update.|Wireless Mouse|The product name should be updated successfully.|Positive|High|
+
 |TC_002|Empty product name|Admin is logged in and the update page is open.|1.Select a product. 2.Clear the product name. 3.Click Update.|Empty product name|The application should show an error message and should not save the changes.|Negative|High|
 
-Write the complete test case report by following the above instructions. Make sure every test case is useful, easy to understand, and give a different test cases.
+Write the complete test case report by following the above instructions. Make sure every test case is useful, easy to understand, and give a different test cases. 
